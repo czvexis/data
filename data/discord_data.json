@@ -428,7 +428,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "Fortnite",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "934764149731389471",
@@ -2778,5 +2781,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-11-29 00:39:31"
+  "updated_at": "2026-11-29 00:54:31"
 }
