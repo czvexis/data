@@ -387,7 +387,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "288771977416671232",
@@ -2781,5 +2784,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-06 06:54:31"
+  "updated_at": "2026-12-06 07:09:31"
 }
