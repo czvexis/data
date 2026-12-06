@@ -3,7 +3,7 @@
   "id": "998541381352034365",
   "icon_url": "https://cdn.discordapp.com/icons/998541381352034365/52bdf77a5666f7faba59ceabeaf12d6d.png?size=1024",
   "member_count": 125,
-  "online_count": 8,
+  "online_count": 6,
   "channels": [
     {
       "id": "1319396462542721135",
@@ -340,7 +340,10 @@
       ],
       "highest_role_priority": 6,
       "bot": true,
-      "game": null
+      "game": {
+        "name": "/help pro help",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "1385677445373624350",
@@ -412,28 +415,6 @@
       "game": null
     },
     {
-      "id": "982927672994832394",
-      "username": "standabossyt",
-      "discriminator": "0",
-      "displayName": "StandaBossYT",
-      "avatar_url": "https://cdn.discordapp.com/avatars/982927672994832394/f402a5726ec839c633445a725b42c983.png?size=1024",
-      "status": "idle",
-      "roles": [
-        {
-          "id": "1331726402051117098",
-          "name": "Pravidla ✅️",
-          "color": "#25c059",
-          "priority": 7
-        }
-      ],
-      "highest_role_priority": 7,
-      "bot": false,
-      "game": {
-        "name": "Euro Truck Simulator 2 with Medal",
-        "type": "ActivityType.playing"
-      }
-    },
-    {
       "id": "515795268235427851",
       "username": "thuglife8675",
       "discriminator": "0",
@@ -449,18 +430,6 @@
         }
       ],
       "highest_role_priority": 7,
-      "bot": false,
-      "game": null
-    },
-    {
-      "id": "1154874444288905259",
-      "username": "hrosik0179_59126",
-      "discriminator": "0",
-      "displayName": "Hrošík",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1154874444288905259/2b57be0a41e58d190dedc1b73ecfbe34.png?size=1024",
-      "status": "idle",
-      "roles": [],
-      "highest_role_priority": 9999,
       "bot": false,
       "game": null
     },
@@ -2260,6 +2229,25 @@
       "game": null
     },
     {
+      "id": "982927672994832394",
+      "username": "standabossyt",
+      "discriminator": "0",
+      "displayName": "StandaBossYT",
+      "avatar_url": "https://cdn.discordapp.com/avatars/982927672994832394/f402a5726ec839c633445a725b42c983.png?size=1024",
+      "status": "offline",
+      "roles": [
+        {
+          "id": "1331726402051117098",
+          "name": "Pravidla ✅️",
+          "color": "#25c059",
+          "priority": 7
+        }
+      ],
+      "highest_role_priority": 7,
+      "bot": false,
+      "game": null
+    },
+    {
       "id": "771023763680133131",
       "username": "stepn_xd",
       "discriminator": "0",
@@ -2693,6 +2681,18 @@
       "game": null
     },
     {
+      "id": "1154874444288905259",
+      "username": "hrosik0179_59126",
+      "discriminator": "0",
+      "displayName": "Hrošík",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1154874444288905259/2b57be0a41e58d190dedc1b73ecfbe34.png?size=1024",
+      "status": "offline",
+      "roles": [],
+      "highest_role_priority": 9999,
+      "bot": false,
+      "game": null
+    },
+    {
       "id": "695736480693223425",
       "username": "jirka131757",
       "discriminator": "0",
@@ -2784,5 +2784,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-06 10:09:31"
+  "updated_at": "2026-12-06 10:24:31"
 }
