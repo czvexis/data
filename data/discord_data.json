@@ -387,7 +387,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "Counter-Strike 2",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "498924085527445527",
@@ -2765,5 +2768,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-11 21:54:31"
+  "updated_at": "2026-12-11 22:09:31"
 }
