@@ -368,25 +368,6 @@
       "game": null
     },
     {
-      "id": "1267544551963234437",
-      "username": "dr.peacockcz",
-      "discriminator": "0",
-      "displayName": "Dr.Peacock",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1267544551963234437/4b9bcde56449f5eecff7a7007711fcc7.png?size=1024",
-      "status": "online",
-      "roles": [
-        {
-          "id": "1331726402051117098",
-          "name": "Pravidla ✅️",
-          "color": "#25c059",
-          "priority": 7
-        }
-      ],
-      "highest_role_priority": 7,
-      "bot": false,
-      "game": null
-    },
-    {
       "id": "1291007129054089277",
       "username": "vrata0",
       "discriminator": "0",
@@ -407,6 +388,25 @@
         "name": "Cuphead",
         "type": "ActivityType.playing"
       }
+    },
+    {
+      "id": "1267544551963234437",
+      "username": "dr.peacockcz",
+      "discriminator": "0",
+      "displayName": "Dr.Peacock",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1267544551963234437/4b9bcde56449f5eecff7a7007711fcc7.png?size=1024",
+      "status": "idle",
+      "roles": [
+        {
+          "id": "1331726402051117098",
+          "name": "Pravidla ✅️",
+          "color": "#25c059",
+          "priority": 7
+        }
+      ],
+      "highest_role_priority": 7,
+      "bot": false,
+      "game": null
     },
     {
       "id": "1316481745251471416",
@@ -2759,5 +2759,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-16 00:39:31"
+  "updated_at": "2026-12-16 00:54:31"
 }
