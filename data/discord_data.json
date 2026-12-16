@@ -384,7 +384,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "842030953547038750",
@@ -403,10 +406,7 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": {
-        "name": "Euro Truck Simulator 2",
-        "type": "ActivityType.playing"
-      }
+      "game": null
     },
     {
       "id": "1402376340157632612",
@@ -2759,5 +2759,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-16 14:39:31"
+  "updated_at": "2026-12-16 14:54:31"
 }
