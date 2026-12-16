@@ -403,7 +403,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "Cuphead",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "498924085527445527",
@@ -422,10 +425,7 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": {
-        "name": "World of Warcraft: Forever",
-        "type": "ActivityType.playing"
-      }
+      "game": null
     },
     {
       "id": "842030953547038750",
@@ -2759,5 +2759,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-16 18:39:31"
+  "updated_at": "2026-12-16 18:54:31"
 }
