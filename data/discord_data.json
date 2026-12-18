@@ -368,11 +368,11 @@
       "game": null
     },
     {
-      "id": "1402376340157632612",
-      "username": "jirulka73",
+      "id": "982927672994832394",
+      "username": "standabossyt",
       "discriminator": "0",
-      "displayName": "Jirulka",
-      "avatar_url": "https://cdn.discordapp.com/avatars/1402376340157632612/6c5996770c985bcd6e5b68131ff2ba04.png?size=1024",
+      "displayName": "StandaBossYT",
+      "avatar_url": "https://cdn.discordapp.com/avatars/982927672994832394/f402a5726ec839c633445a725b42c983.png?size=1024",
       "status": "online",
       "roles": [
         {
@@ -380,12 +380,6 @@
           "name": "Pravidla ✅️",
           "color": "#25c059",
           "priority": 7
-        },
-        {
-          "id": "1376286594239041577",
-          "name": "Člen ČM",
-          "color": "#e67e22",
-          "priority": 9999
         }
       ],
       "highest_role_priority": 7,
@@ -428,7 +422,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "World of Warcraft: Forever",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "842030953547038750",
@@ -1381,6 +1378,31 @@
       "game": null
     },
     {
+      "id": "1402376340157632612",
+      "username": "jirulka73",
+      "discriminator": "0",
+      "displayName": "Jirulka",
+      "avatar_url": "https://cdn.discordapp.com/avatars/1402376340157632612/6c5996770c985bcd6e5b68131ff2ba04.png?size=1024",
+      "status": "offline",
+      "roles": [
+        {
+          "id": "1331726402051117098",
+          "name": "Pravidla ✅️",
+          "color": "#25c059",
+          "priority": 7
+        },
+        {
+          "id": "1376286594239041577",
+          "name": "Člen ČM",
+          "color": "#e67e22",
+          "priority": 9999
+        }
+      ],
+      "highest_role_priority": 7,
+      "bot": false,
+      "game": null
+    },
+    {
       "id": "916314359209279499",
       "username": "johanjebke",
       "discriminator": "0",
@@ -2258,25 +2280,6 @@
       "game": null
     },
     {
-      "id": "982927672994832394",
-      "username": "standabossyt",
-      "discriminator": "0",
-      "displayName": "StandaBossYT",
-      "avatar_url": "https://cdn.discordapp.com/avatars/982927672994832394/f402a5726ec839c633445a725b42c983.png?size=1024",
-      "status": "offline",
-      "roles": [
-        {
-          "id": "1331726402051117098",
-          "name": "Pravidla ✅️",
-          "color": "#25c059",
-          "priority": 7
-        }
-      ],
-      "highest_role_priority": 7,
-      "bot": false,
-      "game": null
-    },
-    {
       "id": "771023763680133131",
       "username": "stepn_xd",
       "discriminator": "0",
@@ -2756,5 +2759,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-18 13:54:31"
+  "updated_at": "2026-12-18 14:09:31"
 }
