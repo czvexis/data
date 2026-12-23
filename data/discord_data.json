@@ -368,12 +368,12 @@
       "game": null
     },
     {
-      "id": "916314359209279499",
-      "username": "johanjebke",
+      "id": "760480714692755456",
+      "username": "peterishere3020",
       "discriminator": "0",
-      "displayName": "Johan Jebke",
-      "avatar_url": "https://cdn.discordapp.com/avatars/916314359209279499/0b4fb318384452c04dfef42361b0455f.png?size=1024",
-      "status": "idle",
+      "displayName": "PítR",
+      "avatar_url": "https://cdn.discordapp.com/avatars/760480714692755456/322d061170685c6dbd79459e34ba17a2.png?size=1024",
+      "status": "online",
       "roles": [
         {
           "id": "1331726402051117098",
@@ -387,11 +387,11 @@
       "game": null
     },
     {
-      "id": "760480714692755456",
-      "username": "peterishere3020",
+      "id": "916314359209279499",
+      "username": "johanjebke",
       "discriminator": "0",
-      "displayName": "PítR",
-      "avatar_url": "https://cdn.discordapp.com/avatars/760480714692755456/322d061170685c6dbd79459e34ba17a2.png?size=1024",
+      "displayName": "Johan Jebke",
+      "avatar_url": "https://cdn.discordapp.com/avatars/916314359209279499/0b4fb318384452c04dfef42361b0455f.png?size=1024",
       "status": "idle",
       "roles": [
         {
@@ -422,7 +422,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "Spotify",
+        "type": "ActivityType.listening"
+      }
     },
     {
       "id": "498924085527445527",
@@ -2759,5 +2762,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-23 19:24:31"
+  "updated_at": "2026-12-23 19:39:31"
 }
