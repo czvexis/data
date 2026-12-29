@@ -3,7 +3,7 @@
   "id": "998541381352034365",
   "icon_url": "https://cdn.discordapp.com/icons/998541381352034365/52bdf77a5666f7faba59ceabeaf12d6d.png?size=1024",
   "member_count": 124,
-  "online_count": 14,
+  "online_count": 15,
   "channels": [
     {
       "id": "1319396462542721135",
@@ -393,6 +393,25 @@
       }
     },
     {
+      "id": "757859534541946882",
+      "username": "tsaba0775",
+      "discriminator": "0",
+      "displayName": "tsaba",
+      "avatar_url": "https://cdn.discordapp.com/avatars/757859534541946882/5f4388448610f5aede2daa801efc9800.png?size=1024",
+      "status": "online",
+      "roles": [
+        {
+          "id": "1331726402051117098",
+          "name": "Pravidla ✅️",
+          "color": "#25c059",
+          "priority": 7
+        }
+      ],
+      "highest_role_priority": 7,
+      "bot": false,
+      "game": null
+    },
+    {
       "id": "1401274293874069575",
       "username": "viteczzek",
       "discriminator": "0",
@@ -428,7 +447,10 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": null
+      "game": {
+        "name": "Car For Sale Simulator 2023",
+        "type": "ActivityType.playing"
+      }
     },
     {
       "id": "498924085527445527",
@@ -447,10 +469,7 @@
       ],
       "highest_role_priority": 7,
       "bot": false,
-      "game": {
-        "name": "World of Warcraft: Forever",
-        "type": "ActivityType.playing"
-      }
+      "game": null
     },
     {
       "id": "493393437543104533",
@@ -2425,25 +2444,6 @@
       "game": null
     },
     {
-      "id": "757859534541946882",
-      "username": "tsaba0775",
-      "discriminator": "0",
-      "displayName": "tsaba",
-      "avatar_url": "https://cdn.discordapp.com/avatars/757859534541946882/5f4388448610f5aede2daa801efc9800.png?size=1024",
-      "status": "offline",
-      "roles": [
-        {
-          "id": "1331726402051117098",
-          "name": "Pravidla ✅️",
-          "color": "#25c059",
-          "priority": 7
-        }
-      ],
-      "highest_role_priority": 7,
-      "bot": false,
-      "game": null
-    },
-    {
       "id": "767429136087121920",
       "username": "atom171",
       "discriminator": "0",
@@ -2771,5 +2771,5 @@
       "game": null
     }
   ],
-  "updated_at": "2026-12-29 13:39:31"
+  "updated_at": "2026-12-29 13:54:31"
 }
